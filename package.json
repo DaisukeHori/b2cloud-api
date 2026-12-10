@@ -4,7 +4,7 @@
   "description": "ヤマト運輸 B2クラウド の TypeScript API / MCPサーバー",
   "type": "commonjs",
   "engines": {
-    "node": "22.x"
+    "node": "26.x"
   },
   "scripts": {
     "dev": "vercel dev",

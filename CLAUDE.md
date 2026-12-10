@@ -59,7 +59,7 @@
 | 領域 | 選定 |
 |------|------|
 | 言語 | TypeScript (strict: true) |
-| ランタイム | Node.js 22.x (Vercel) |
+| ランタイム | Node.js 26.x (Vercel) |
 | HTTP | `undici` ^6.0 |
 | Cookie | `tough-cookie` ^5.0 |
 | msgpack | `@msgpack/msgpack` ^3 |
